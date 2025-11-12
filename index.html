@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veo 3 Consistent Character Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Veo 3 Consistent Character Prompt Generator</h1>
+        <p>Isi kolom di bawah ini untuk menghasilkan prompt yang terstruktur untuk Veo 3.</p>
+
+        <div class="form-group">
+            <label for="judulScane">1. Judul Scane</label>
+            <input type="text" id="judulScane" placeholder="Contoh: Terminal bus malam">
+        </div>
+
+        <div class="form-group">
+            <label for="deskripsiKarakterInti">2. Deskripsi Karakter Inti</label>
+            <textarea id="deskripsiKarakterInti" rows="3" placeholder="Contoh: Seorang vlogger wanita muda asal Minang berusia 27 tahun. Perawakan/Bentuk Tubuh: tubuh mungil, tinggi 158cm..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="detailSuaraKarakter">3. Detail Suara Karakter</label>
+            <textarea id="detailSuaraKarakter" rows="2" placeholder="Contoh: Dia berbicara dengan suara wanita muda yang hangat dan penuh semangat. Nada: mezzo-soprano..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="aksiKarakter">4. Aksi Karakter</label>
+            <input type="text" id="aksiKarakter" placeholder="Contoh: berjalan di sekitar terminal bus malam...">
+        </div>
+
+        <div class="form-group">
+            <label for="ekspresiKarakter">5. Ekspresi Karakter</label>
+            <input type="text" id="ekspresiKarakter" placeholder="Contoh: Karakter menunjukkan ekspresi kagum dan antusias...">
+        </div>
+
+        <div class="form-group">
+            <label for="latarTempatWaktu">6. Latar Tempat & Waktu</label>
+            <input type="text" id="latarTempatWaktu" placeholder="Contoh: latar tempat: di terminal bus antar kota malam hari...">
+        </div>
+
+        <div class="form-group">
+            <label for="detailVisualTambahan">7. Detail Visual Tambahan</label>
+            <textarea id="detailVisualTambahan" rows="3" placeholder="Contoh: Pencahayaan: natural dari lampu jalan... Gaya Video/Art Style: cinematic realistis..."></textarea>
+        </div>
+        
+        <div class="form-group">
+            <label for="gerakanKamera">Gerakan Kamera</label>
+            <select id="gerakanKamera">
+                <option value="Static (Statis)">Static (Statis)</option>
+                <option value="Pan">Pan</option>
+                <option value="Tilt">Tilt</option>
+                <option value="Dolly">Dolly</option>
+                <option value="Zoom">Zoom</option>
+                <option value="Track">Track</option>
+                <option value="Crane">Crane</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="suasanaKeseluruhan">8. Suasana Keseluruhan</label>
+            <input type="text" id="suasanaKeseluruhan" placeholder="Contoh: Suasana sibuk, ramai, dengan kesan perjalanan malam...">
+        </div>
+
+        <div class="form-group">
+            <label for="suaraLingkunganAmbience">9. Suara Lingkungan/Ambience</label>
+            <input type="text" id="suaraLingkunganAmbience" placeholder="Contoh: SOUND: suara mesin bus menyala...">
+        </div>
+
+        <div class="form-group">
+            <label for="dialogKarakter">10. Dialog Karakter (dalam Bahasa Indonesia)</label>
+            <textarea id="dialogKarakter" rows="2" placeholder="Contoh: Karakter berkata: 'Tiap kota punya terminal kayak gini...'"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="negativePrompt">11. Negative Prompt</label>
+            <textarea id="negativePrompt" rows="4" readonly>Hindari: teks di layar, subtitle, tulisan di video, font, logo, distorsi, artefak, anomali, wajah ganda, anggota badan cacat, tangan tidak normal, orang tambahan, objek mengganggu, kualitas rendah, buram, glitch, suara robotik, suara pecah.</textarea>
+        </div>
+
+        <button id="generatePrompt">Generate Prompt</button>
+
+        <h2>Hasil Prompt Veo 3:</h2>
+        <div id="resultPrompt" class="result-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
